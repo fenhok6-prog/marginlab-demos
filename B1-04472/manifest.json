@@ -1,0 +1,37 @@
+{
+  "task": 13483,
+  "exercise": "B1-04472",
+  "version": "1.0.0",
+  "parameters": "1.0.0",
+  "discipline": "Visual Coding · 物理与工程仿真",
+  "scenario": "抛体运动",
+  "difficulty": "困难",
+  "features": [
+    "投篮下行交点",
+    "相对风阻",
+    "双轨比较",
+    "截面偏差阈值"
+  ],
+  "sha256": {
+    "README.md": "7593562a3353a2dad63c04715a748cead6597500f1cefc978cdc43407cf58466",
+    "SOURCES.md": "9acf2dbe4fe7fbf0025de1abd124627a50802d9f8414b8ca369049ba9cfdc9e3",
+    "brief/commission.md": "5e72ebf06e225f14135a35fe21115d765488fab7cfc89b27e2a480fab7f0a16a",
+    "evidence/README.md": "b05286cd13971879a891703ccc7a50a17f3bbf97ccb74230668e8d67ff04467b",
+    "evidence/court-1120.png": "f31f74f391f4aeeee5cc9d26875e682a47203df3bcc902aaef929c12d8854c35",
+    "evidence/court-375.png": "11b670b1f67b3f4f227ee7e63237ef92c068443b8c3ec25cb3a171c96cd8e804",
+    "evidence/numerical.txt": "14dcccc47d4107a56a6a9bc782a8207c2193c71d84c49ee0d487f3030ab44867",
+    "evidence/ui.txt": "8ef21aa135d8e5356803ea22f69158a50e10f19d46bbdd395994ba8bd38c2833",
+    "inputs/README.md": "94c7d54c867bfc1d9b3ee21a455cfa065dccee7f10383d121b5687fdd6e31c3a",
+    "inputs/court.svg": "e609ab50f2a3e60da6dfb75c922e7c985a2379862b6a6279c2cddeef4df31933",
+    "inputs/parameters.json": "655b7807e2207638c70571344beb907e666dca1ebd96b22b56efdd9f219a2a2b",
+    "inputs/vacuum.cjs": "f2bbcdeb0da76d2e892a64d6c7807b33d63ed8f2468f54438e09769d2eb56877",
+    "reference/flight.js": "3100860524f19bc865b37f1b4fdb5f2c56e8ee085e1eea25907b37b3d5c04510",
+    "reference/index.html": "8c56506f3777b84e977ae2f7ee760ccc45ee102c899a414c0ca9f5421bad8754",
+    "reference/lab.js": "22c7d233b177ede69639fb7626aa7ef649625e9c0d8320b26b3235a957e7c0c6",
+    "reference/style.css": "b298370e8bac64dc8fbe52092c65a1c0c772d2a60461ea27b21bc64b2b878e2f",
+    "rubric/checklist.md": "582c02c8793589147bef0299b560891b388af9564d0ebffbbefe923737d9f46b",
+    "test.cjs": "21b1dda7806e2723ff7fcb9b0d9a0348ad1a0efc10909ccad8791bc5d156ffc1",
+    "ui-test.cjs": "06659ccf38d2327e253782a79f136ccff4ff347856769a4096df3e46eeda9f08",
+    "verify.cjs": "4de5672d5d3d425a1629af976f619ff3620bd3279bfc74810210663c871dbf30"
+  }
+}

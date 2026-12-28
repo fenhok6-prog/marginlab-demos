@@ -1,0 +1,13 @@
+Node v24.24.0 / win32 x64 / Chrome 159.0.8154.113 / Playwright 1.62.1
+375 R1 chart, controls, no overlap, dashed overlay toggle PASS
+375 R2 controls, long, short, below rim, wind and zero drag PASS
+375 R2 normal ratio 0.9982 simulated visibilitychange pause PASS
+375 R2 slow ratio 0.2455
+375 R2 pause frozen for 230ms at 0.066s, resume, change during slow play, seek, replay, reset PASS
+375 R4 offline, 0 external requests, 0 page errors PASS
+1120 R1 chart, controls, no overlap, dashed overlay toggle PASS
+1120 R2 controls, long, short, below rim, wind and zero drag PASS
+1120 R2 normal ratio 0.9987 simulated visibilitychange pause PASS
+1120 R2 slow ratio 0.2454
+1120 R2 pause frozen for 230ms at 0.066s, resume, change during slow play, seek, replay, reset PASS
+1120 R4 offline, 0 external requests, 0 page errors PASS

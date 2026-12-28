@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "coordinates": "x toward hoop, y upward, origin on floor under release",
+  "constants": {
+    "g_m_s2": 9.81, "releaseHeight_m": 2.05, "rimHeight_m": 3.05,
+    "rimDistance_m": 4.60, "innerRadius_m": 0.225, "ballRadius_m": 0.120
+  },
+  "controls": [
+    {"key":"speed","unit":"m/s","min":5,"max":11,"step":0.05,"initial":7.80},
+    {"key":"angle","unit":"deg","min":15,"max":80,"step":1,"initial":51},
+    {"key":"wind","unit":"m/s","min":-5,"max":5,"step":0.1,"initial":0},
+    {"key":"k","unit":"1/m","min":0,"max":0.04,"step":0.001,"initial":0.018}
+  ],
+  "sampling": {"solverStep_s":0.004166666666666667,"dotInterval_s":0.1,"slowFactor":0.25},
+  "vacuumGrid": {"speed_m_s":[4,7,9,12],"angle_deg":[12,30,45,66,84],"h_m":[0,1.6,2.05,3.5]},
+  "boundaryOffsets_cm": [-10.6,-10.5,0,10.5,10.6]
+}

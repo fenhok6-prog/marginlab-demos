@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>弧线 · 投篮实验室</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <svg aria-hidden="true" viewBox="0 0 54 54" width="50" height="50">
+      <circle cx="27" cy="27" r="25" fill="#fa7b40"/>
+      <g fill="none" stroke="#192f2a" stroke-width="2.2" transform="rotate(-29 27 27)">
+        <circle cx="27" cy="27" r="24"/><path d="M27 3v48M3 27h48M12 8Q33 27 12 46M42 8Q21 27 42 46"/>
+      </g>
+    </svg>
+    <h1>弧线<span>投篮实验室</span></h1>
+    <span class="edition">运动与力 <i></i> 01</span>
+  </header>
+  <div class="bench">
+    <section class="scene" aria-label="轨迹与回放">
+      <div class="scene-head">
+        <div class="legend"><span id="actual">当前轨迹</span><span id="ghost">无阻力</span></div>
+        <span class="clock" id="clock">0.000 s</span>
+      </div>
+      <canvas width="960" height="500" aria-label="侧视球场，实线与白点表示当前轨迹和每 0.1 秒的位置，虚线表示无阻力对照"></canvas>
+      <div class="ribbon">
+        <div id="result" role="status"><span id="zone"></span><span id="gap"></span></div>
+        <span id="cross"></span>
+      </div>
+      <div class="metrics">
+        <div>最高点<b id="peak"></b></div><div>落地时间<b id="time"></b></div><div>水平位移<b id="range"></b></div>
+      </div>
+      <div class="transport">
+        <button id="go" type="button">投一次</button>
+        <input type="range" min="0" max="1000" value="0" id="seek" aria-label="回放进度">
+        <label class="switch"><input type="checkbox" id="slow"><span>慢放 ×¼</span></label>
+      </div>
+    </section>
+    <section class="controls" aria-label="设置投篮参数">
+      <div class="heading"><h2>出手参数</h2><button id="reset" type="button"><span aria-hidden="true">↺</span> 复位</button></div>
+      <div id="sliders"></div>
+      <label class="compare"><input type="checkbox" id="ref" checked>叠加无阻力轨迹</label>
+    </section>
+  </div>
+  <aside>
+    <div><strong>试一试</strong><p>保持仰角 51°，把初速从 7.80 调到 8.00 m/s。两条轨迹都越过篮圈高度，哪一球能在下落时穿过窗口？</p></div>
+    <div><strong>怎样算通过</strong><p>篮心在出手点前方 4.60 m、高 3.05 m。球心下降到该高度时，水平偏差在 ±10.5 cm 以内即通过。只测截面，不模拟碰圈或反弹。</p></div>
+  </aside>
+  <footer>出手高度 2.05 m　 ·　重力加速度 9.81 m/s²　 ·　正风速吹向篮筐　 ·　白点相隔 0.1 s</footer>
+</main>
+<script src="flight.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>

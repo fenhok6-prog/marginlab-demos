@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="title">
+<title id="title">投篮侧视几何输入图。横向间距 4.60 米，篮高 3.05 米，出手高 2.05 米。</title>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#386a61"/></marker>
+  <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse" x="150" y="400"><path d="M50 0H0V50" stroke="#d6dfd9" stroke-width="1" fill="none"/></pattern>
+</defs>
+<rect width="920" height="510" fill="#faf9ef"/>
+<g font-family="system-ui, sans-serif" font-size="17" fill="#163831">
+  <text x="40" y="40" font-size="25" font-weight="700">出手与篮圈　/　侧视标注</text>
+  <text x="881" y="39" text-anchor="end">网格 0.50 m　·　向右为正</text>
+  <rect x="100" y="70" width="600" height="330" fill="url(#grid)"/>
+  <g fill="none" stroke="#386a61" stroke-width="1.6" marker-end="url(#arrow)">
+    <path d="M100 400H713"/><path d="M150 400V72"/>
+    <path d="M150 195L222 106"/><path d="M332 104H454"/>
+  </g>
+  <g stroke="#648478" stroke-dasharray="5 5" fill="none">
+    <path d="M610 95V457M150 195H281M150 400V457M85 195H150M610 95H750"/>
+  </g>
+  <g fill="none" stroke="#386a61" stroke-width="1.4" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <path d="M150 444H610"/><path d="M85 195V400"/><path d="M742 95V400"/>
+  </g>
+  <path d="M193 195A43 43 0 0 0 177 162" fill="none" stroke="#da6227" stroke-width="2"/>
+  <circle cx="150" cy="195" r="12" fill="#f48649"/>
+  <path d="M587.5 95H632.5" stroke="#e76829" stroke-width="5"/>
+  <circle cx="610" cy="95" r="4" fill="#163831"/>
+  <text x="164" y="87">y</text><text x="710" y="386">x</text>
+  <text x="236" y="114">v₀</text><text x="203" y="179">θ</text>
+  <text x="351" y="92">水平风</text>
+  <text x="163" y="223">出手点</text><text x="554" y="80">篮圈中心</text>
+  <text x="64" y="299" transform="rotate(-90 64 299)" text-anchor="middle">2.05 m</text>
+  <text x="765" y="247" transform="rotate(-90 765 247)" text-anchor="middle">3.05 m</text>
+  <text x="380" y="470" text-anchor="middle">4.60 m</text>
+  <text x="121" y="423">O</text>
+  <text x="308" y="304">球半径　0.120 m</text>
+  <text x="308" y="335">篮圈内半径　0.225 m</text>
+</g>
+</svg>
