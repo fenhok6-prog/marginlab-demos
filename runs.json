@@ -1,0 +1,159 @@
+{
+  "flight": [
+    {
+      "speed": 8,
+      "crossingX": 4.936319407852647,
+      "offsetCm": 33.631940785264725,
+      "clear": false
+    },
+    {
+      "speed": 7.8,
+      "crossingX": 4.657758381081169,
+      "offsetCm": 5.775838108116904,
+      "clear": true
+    }
+  ],
+  "cloth": [
+    {
+      "iterations": 8,
+      "anchorDrift": 0,
+      "edgeErrorPercent": 14.38949766544435
+    },
+    {
+      "iterations": 16,
+      "anchorDrift": 0,
+      "edgeErrorPercent": 8.519768386004479
+    }
+  ],
+  "replay": [
+    {
+      "active": true,
+      "trace": [
+        {
+          "tick": 1,
+          "hp": 3,
+          "kills": 0
+        },
+        {
+          "tick": 16,
+          "hp": 3,
+          "kills": 1
+        },
+        {
+          "tick": 30,
+          "hp": 3,
+          "kills": 2
+        },
+        {
+          "tick": 52,
+          "hp": 3,
+          "kills": 3
+        },
+        {
+          "tick": 81,
+          "hp": 3,
+          "kills": 4
+        },
+        {
+          "tick": 104,
+          "hp": 3,
+          "kills": 5
+        },
+        {
+          "tick": 118,
+          "hp": 3,
+          "kills": 6
+        },
+        {
+          "tick": 139,
+          "hp": 3,
+          "kills": 7
+        },
+        {
+          "tick": 167,
+          "hp": 3,
+          "kills": 8
+        },
+        {
+          "tick": 199,
+          "hp": 3,
+          "kills": 9
+        },
+        {
+          "tick": 227,
+          "hp": 3,
+          "kills": 10
+        },
+        {
+          "tick": 254,
+          "hp": 3,
+          "kills": 11
+        },
+        {
+          "tick": 268,
+          "hp": 3,
+          "kills": 12
+        },
+        {
+          "tick": 284,
+          "hp": 3,
+          "kills": 13
+        },
+        {
+          "tick": 298,
+          "hp": 3,
+          "kills": 14
+        },
+        {
+          "tick": 318,
+          "hp": 3,
+          "kills": 15
+        },
+        {
+          "tick": 346,
+          "hp": 3,
+          "kills": 16
+        },
+        {
+          "tick": 362,
+          "hp": 3,
+          "kills": 17
+        },
+        {
+          "tick": 390,
+          "hp": 3,
+          "kills": 18
+        }
+      ],
+      "finish": 390,
+      "result": "won"
+    },
+    {
+      "active": false,
+      "trace": [
+        {
+          "tick": 1,
+          "hp": 3,
+          "kills": 0
+        },
+        {
+          "tick": 317,
+          "hp": 2,
+          "kills": 0
+        },
+        {
+          "tick": 407,
+          "hp": 1,
+          "kills": 0
+        },
+        {
+          "tick": 497,
+          "hp": 0,
+          "kills": 0
+        }
+      ],
+      "finish": 497,
+      "result": "lost"
+    }
+  ]
+}
