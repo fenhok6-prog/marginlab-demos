@@ -1,0 +1,6 @@
+L1 {"optimal":["DDRRRRUURR",10],"fewestSteps":["RRRRRR",14]}
+L2 {"optimal":["RRDDLLRRUURRDDRRRRUU",20],"fewestSteps":["RRDDLLRRUURRRRRR",24]}
+L3 {"optimal":["DDDDDDUURRRRRUUUURRRRR",22],"fewestSteps":["RRRRRRRDDDDRRRUULUUR",36]}
+PASS wall, gate, undo, key reuse, restart, replay, lock, fork, no path and invalid input
+PASS exhaustive {"total":625,"blocked":185,"reachable":440}
+PASS manifest B1-01256 23 files checked

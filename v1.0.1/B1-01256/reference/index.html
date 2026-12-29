@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101428">
+<title>地铁检修迷宫 · 夜班检修组</title>
+<link rel="stylesheet" href="station.css">
+<script defer src="../inputs/levels.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="tiles.js"></script>
+<script defer src="desk.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="train" viewBox="0 0 32 32"><path fill="currentColor" fill-rule="evenodd" d="M8 2h16v2h3v3h2v16h-3v2h-2l4 5h-5l-2-3H11l-2 3H4l4-5H6v-2H3V7h2V4h3zm5 2v2h6V4zM7 9v7h8V9zm10 0v7h8V9zM7 19v3h4v-3zm14 0v3h4v-3z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12l8-8 8 8M12 5v16"/></symbol>
+<symbol id="return" viewBox="0 0 24 24"><path d="M8 4L2 10l6 6M3 10h12a5 5 0 0 1 0 10H10"/></symbol>
+<symbol id="again" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 4m0 3v.4"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><path d="M10 14l4-4M3 21l8-8m-5 5 3 3m0-6 3 3"/><circle cx="16" cy="8" r="5"/></symbol>
+<symbol id="watch" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 0v4m0 4v4l3 1M18 7l2-2"/></symbol>
+</defs></svg>
+<main>
+<header>
+<div class="brand"><svg class="rail" aria-hidden="true"><use href="#train"/></svg><div><h1>地铁检修迷宫</h1><div class="subtitle">夜班检修组<span></span>地下线路作业</div></div></div>
+<nav aria-label="选择关卡" id="route"></nav>
+<button id="manual" class="quiet"><svg><use href="#help"/></svg>玩法</button>
+</header>
+<div class="layout">
+<section class="deck" aria-label="游戏区">
+<div class="stagehead"><div class="sign"><span id="number">01</span><h2 id="name">道岔口</h2></div><div id="hint">请选择关卡</div></div>
+<div id="mapbox"><canvas tabindex="0" id="map" width="720" height="400" aria-label="检修迷宫，可点相邻格或使用方向键" aria-describedby="readgrid"></canvas><pre id="readgrid" class="sr"></pre></div>
+<div class="legend" id="legend" aria-label="地图图例"></div>
+</section>
+<aside>
+<div class="ticket">
+<div class="ticketHead"><b><svg><use href="#watch"/></svg>检修记录</b><span id="serial">01 / 03</span></div>
+<div class="stats"><div><span>累计用时</span><div><strong id="clock">00</strong> 分</div></div><div><span>移动步数</span><div><strong id="steps">00</strong> 步</div></div></div>
+<div class="perforation"></div>
+<div id="pocket"><svg><use href="#key"/></svg><span id="keyState">未持钥匙</span><i id="dots" aria-hidden="true"></i></div>
+</div>
+<div class="controller">
+<div class="notice" id="notice" role="status"></div>
+<div id="play">
+<div class="pad" aria-label="移动按钮">
+<button data-go="U" aria-label="向上"><svg><use href="#arrow"/></svg></button>
+<button data-go="L" aria-label="向左"><svg><use href="#arrow"/></svg></button>
+<i aria-hidden="true"></i>
+<button data-go="R" aria-label="向右"><svg><use href="#arrow"/></svg></button>
+<button data-go="D" aria-label="向下"><svg><use href="#arrow"/></svg></button>
+</div>
+<div class="ops"><button id="undo"><svg><use href="#return"/></svg>撤销</button><button id="reset"><svg><use href="#again"/></svg>重开</button></div>
+</div>
+<div id="won" hidden><h3 id="result"></h3><p id="delta"></p>
+<button id="compare" class="accent">对比回放</button>
+<div class="ops"><button id="retry">再玩一次</button><button id="next">下一站</button></div></div>
+</div>
+</aside>
+</div>
+<footer><span>方向键或 WASD 移动　·　Z 撤销　·　R 重开</span><span>点击相邻格或滑动一步</span><div></div><b>普通格 1 分，施工格可走，计 9 分</b></footer>
+</main>
+<dialog id="guide"><div class="modal">
+<div class="dhead"><h2>夜班手册</h2><button class="close" aria-label="关闭手册">×</button></div>
+<p>带橙色安全帽的是你。选一条路，抵达绿色出口。目标是用时最少，可以多走几步绕开施工区。</p>
+<ul><li>每进一格记 1 分钟。斜纹施工格每次记 9 分钟。起点不计时，撞墙不扣时。</li><li>走到钥匙上自动拾取。拿到后可以反复穿过同关的门。撤销能退回拾取前。</li><li>键盘方向键、WASD、方向按钮、点击相邻格或滑动均可移动。不允许斜走。</li><li>到站后当前路线锁定。对比回放按同一个时钟播放，施工格满 9 分钟才到达。</li></ul>
+<p>随时换站会从该站起点重新开始。重开清除本次路线。记录只保留在本页。</p>
+<details><summary>两张检修测试图</summary><p>切换将结束当前路线。点顶部任一站返回正式关卡。</p><div class="ops"><button id="fork">取钥折返</button><button id="blocked">断路检验</button></div></details>
+</div></dialog>
+<dialog id="review"><div class="modal">
+<div class="dhead"><h2>路线回放</h2><button class="close" aria-label="关闭回放">×</button></div>
+<div class="pair">
+<div><h3><i class="solid"></i>你的路线</h3><canvas id="mine" aria-label="个人路线"></canvas><p id="mineStats"></p></div>
+<div><h3><i class="dash"></i>最短用时</h3><canvas id="gold" aria-label="最优路线"></canvas><p id="goldStats"></p></div>
+</div>
+<div class="runner"><button class="accent" id="toggle">播放</button><input type="range" min="0" step="1" id="seek" aria-label="回放时间"><output id="pos"></output></div>
+<p id="insight"></p>
+</div></dialog>
+</body></html>
