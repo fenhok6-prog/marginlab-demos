@@ -1,0 +1,10 @@
+Node 24.24.0 | Playwright 1.62.1 | Chrome 159.0.8154.113 | win32 x64
+1440 PASS | focus, full input, repeat selection preserves lot, spare pieces, edit guard, single-box hold on shortage/sufficient stock, original receipt
+1440x900 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+375 PASS | focus, full input, repeat selection preserves lot, spare pieces, edit guard, single-box hold on shortage/sufficient stock, original receipt
+375x812 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+320 PASS | focus, full input, repeat selection preserves lot, spare pieces, edit guard, single-box hold on shortage/sufficient stock, original receipt
+320x740 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+960 PASS | focus, full input, repeat selection preserves lot, spare pieces, edit guard, single-box hold on shortage/sufficient stock, original receipt
+960x760 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+PASS | local storage disabled: warning, in-memory order, no persistence

@@ -1,0 +1,12 @@
+PASS A1 empty and exact 24000
+PASS A2 one cm2 changes carton, shortage and shipping
+PASS A3 waste rounding and exact 8 percent
+PASS A4 per-room ceilings, carton merge, keeping lots and SKUs separate
+PASS A5 room update, shipping restored after removal, no stock reservation in cart
+PASS A6 stock conflict is atomic, failed operation preserves full plan
+PASS A7 reject malformed input, sold-out variant and bad edits
+PASS A8 orientation and four-way repeat
+9672 combinations checked, exact cartons and fen
+PASS A9 full range sample with integer oracle
+PASS A10 temporary one-box hold and no hidden inventory deduction
+All tests passed.

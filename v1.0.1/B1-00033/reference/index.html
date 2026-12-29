@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; img-src 'self' file: data:; style-src 'self' file: 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>拼花小铺 · 花砖选购</title>
+<link rel="icon" href="../inputs/tiles/iris.svg">
+<link rel="stylesheet" href="shop.css">
+<script defer src="../inputs/shop.js"></script>
+<script defer src="store.js"></script>
+<script defer src="shop-ui.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4.5 7.5h15l1 13h-17zM8.5 9V6a3.5 3.5 0 1 1 7 0v3"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="m12 2 10 5v10l-10 5-10-5V7l10-5ZM2 7l10 5 10-5M12 12v10M7 4.5l10 5"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="wind" viewBox="0 0 24 24"><path d="M3 3h8v8ZM21 3v8h-8ZM21 21h-8v-8ZM3 21v-8h8Z" fill="currentColor"/></symbol>
+<symbol id="turn" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0 -1 7M20 4v6h-6"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="order" viewBox="0 0 24 24"><path d="M5 3h14v18l-3.5-2-3.5 2-3.5-2L5 21zM9 8h6M9 12h4"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1ZM12 6v14"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="2.5"/></symbol>
+</defs></svg>
+<div class="banner"><svg><use href="#box"/></svg>全店满 6 箱免运费 <span>·</span> 不满 6 箱运费 ¥18</div>
+<header><div class="wrap mast">
+<div class="wordmark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3C4 -4 13 13 3 20C-4 36 13 27 20 37C36 44 27 27 37 20C44 4 27 13 20 3Z" fill="currentColor"/><path d="M15 15Q-3 0 18 4L20 14Q29-4 36 7L26 20Q45 29 33 34L20 26Q13 43 5 33L14 20Q-3 13 5 7Z" fill="currentColor"/><path d="M20 20Q3 5 16 19Q5 37 20 24Q38 37 25 20Q38 3 20 16Z" fill="white"/><circle cx="20" cy="20" r="3.5" fill="#ffbf42"/></svg>拼花小铺</div>
+<nav><button class="link" data-do="catalog"><svg><use href="#grid"/></svg>全部花砖</button>
+<button class="link" data-do="help"><svg><use href="#book"/></svg>测量指南</button>
+<button class="link" data-do="orders"><svg><use href="#order"/></svg>我的订单</button></nav>
+<button class="cartBtn" data-do="cart"><svg><use href="#bag"/></svg>购物车 <span id="badge">0</span></button>
+</div></header>
+<noscript>请在浏览器中启用 JavaScript 以试铺和试算。</noscript>
+<p id="storageWarning" class="wrap warning" role="status" hidden>浏览器不允许本地存储。购物车和模拟订单仅在本页保留，刷新前请记下明细。</p>
+<main class="wrap">
+<section class="visual" aria-label="花砖试铺">
+<div class="wall" id="preview">
+<div class="tiling" id="wall"></div>
+<span class="direction"><span id="arrow">↑</span><span id="start">起铺 0°</span></span>
+<button class="magnify" data-do="expand" aria-label="放大预览"><svg><use href="#open"/></svg></button>
+</div>
+<div class="layout">
+<div class="switch" role="group" aria-label="铺排方式">
+<button id="straight" data-do="mode" data-val="straight"><svg><use href="#grid"/></svg>正铺</button>
+<button id="pin" data-do="mode" data-val="pin"><svg><use href="#wind"/></svg>旋转拼花</button>
+</div>
+<button id="rotate" class="link" data-do="rotate"><svg><use href="#turn"/></svg>转向 90°</button>
+</div>
+</section>
+<section class="config" aria-label="花色和用量">
+<div class="topline"><span id="code"></span><button class="link blue" data-do="catalog">筛选花色 <svg><use href="#right"/></svg></button></div>
+<div class="product"><h1 id="title"></h1><div><strong id="price"></strong> / 箱</div></div>
+<p id="note"></p>
+<div class="samples" id="swatches" role="group" aria-label="选择花色"></div>
+<div class="two options">
+<div><h2>单砖规格</h2><div id="sizes" class="choices"></div></div>
+<label>色批与余量<select id="lot"></select></label>
+</div>
+<div class="spec"><svg><use href="#box"/></svg><span id="coverage"></span></div>
+<section class="measure">
+<div class="between"><h2 id="meterTitle">房间用量</h2><div class="inline">
+<button id="cancel" class="link" data-do="cancel" hidden>取消编辑</button>
+<button class="link blue" data-do="example">套用样例 <svg><use href="#right"/></svg></button></div></div>
+<div class="fields">
+<label>房间名<input id="room" value="玄关" autocomplete="off"></label>
+<label>净面积<span class="unit"><input id="area" value="24000" inputmode="numeric" autocomplete="off"><span>cm²</span></span></label>
+<label>损耗率<span class="unit"><input id="waste" value="0" inputmode="numeric" autocomplete="off"><span>%</span></span></label>
+</div>
+</section>
+<div class="tally" aria-live="polite" aria-atomic="true">
+<div class="between"><span id="count"></span><b id="total"></b></div>
+<div id="breakdown"></div><div id="error" class="warning" hidden></div></div>
+<button class="primary" id="add" data-do="add"><svg><use href="#bag"/></svg><span id="addText">加入购物车</span></button>
+</section>
+</main>
+<footer class="wrap"><span>拼花小铺　·　离线体验店</span><span>模拟结账，无真实交易</span></footer>
+<dialog id="panel" aria-labelledby="panelTitle">
+<div class="dockhead"><h2 id="panelTitle"></h2><button data-do="close" class="close" aria-label="关闭"><svg><use href="#x"/></svg></button></div>
+<div id="inside"></div>
+</dialog>
+</body></html>

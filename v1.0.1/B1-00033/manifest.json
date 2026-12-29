@@ -1,0 +1,137 @@
+{
+  "id": "B1-00033",
+  "category": "Visual Coding / 网站开发 / 电商店铺 / 专家",
+  "version": "1.0.1",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3680,
+      "sha256": "62cb5a227f1d1ccc0766191d50d23f6413a15c395e905dc3fab03c381951b658"
+    },
+    {
+      "file": "SOURCES.md",
+      "bytes": 2398,
+      "sha256": "b3f550a0fa4880ae3e5fc2d19408a221d9d7cae8eeb0319e945b3346b352a959"
+    },
+    {
+      "file": "brief/commission.md",
+      "bytes": 3433,
+      "sha256": "bf1d105c29c9968824745c117f32d107613570e47b4e67006b71e78de4528fa4"
+    },
+    {
+      "file": "evidence/README.md",
+      "bytes": 2509,
+      "sha256": "7d10e7436a985a8debe9cab4f271f883026bd28353b3684dd746ab50880f1623"
+    },
+    {
+      "file": "evidence/browser.txt",
+      "bytes": 1397,
+      "sha256": "4d637d654f91c65d7303ba31256a6fcf82e5363bf34ee2ba568cebfa4a6c1e67"
+    },
+    {
+      "file": "evidence/conflict-375.png",
+      "bytes": 36997,
+      "sha256": "d3591110de2c371f0aab0a1e0708448b89aa0df41bb588c166b4577bf47bcef4"
+    },
+    {
+      "file": "evidence/merge-375.png",
+      "bytes": 37929,
+      "sha256": "141461229fb56ddf05c1471994d35dc5a73aae407c8491363071207ac60351da"
+    },
+    {
+      "file": "evidence/numeric.txt",
+      "bytes": 647,
+      "sha256": "8499ab48e96766e5b8e88e741d2c58c45fc1133448cabe0ad5d94aeb18fa2fa5"
+    },
+    {
+      "file": "evidence/shop-1440.png",
+      "bytes": 362572,
+      "sha256": "7abcaa9aaf9a3424e29e7be4ea4a3a82b827d99bb908aa54db8c4330d46c5fee"
+    },
+    {
+      "file": "evidence/shop-375.png",
+      "bytes": 196482,
+      "sha256": "267f812299ef6c2cd777ca6e8fc83ecc29601c22edb912cb227bb9290a766723"
+    },
+    {
+      "file": "inputs/README.md",
+      "bytes": 2083,
+      "sha256": "dd11cb9e0523a33a2e04c3b3faf0e5dd0539c0fe0e52a9fb19d4663c501341d7"
+    },
+    {
+      "file": "inputs/shop.js",
+      "bytes": 1606,
+      "sha256": "160a4934e05fd620019ad843fe1e9086d7dc4fac1a4d3b1f3ec05a276b572aa3"
+    },
+    {
+      "file": "inputs/tiles/arch.svg",
+      "bytes": 559,
+      "sha256": "42d4ea21e8a49d091fbadb0ffda714b6d562919365f607965ea0dd2c3fe73517"
+    },
+    {
+      "file": "inputs/tiles/iris.svg",
+      "bytes": 4679,
+      "sha256": "deaa7dea559d6bcd106a863df2045b66284d228421fb40d4be2a3e90b0706a8e"
+    },
+    {
+      "file": "inputs/tiles/olive.svg",
+      "bytes": 676,
+      "sha256": "74a0d32c7e8a8ab034db72c92b901e4998ffd24fd1a62ae92a5643a27c8cb437"
+    },
+    {
+      "file": "inputs/tiles/pine.svg",
+      "bytes": 463,
+      "sha256": "de477ebe121bd0527d9852f1f221909a446a8b49638c51fc3a668dcffa7b1d86"
+    },
+    {
+      "file": "inputs/tiles/sun.svg",
+      "bytes": 3033,
+      "sha256": "520f8c8cb2cec6827ec60a8d2ec35e33ce69d46781dd63a8547f94540699bade"
+    },
+    {
+      "file": "inputs/tiles/tide.svg",
+      "bytes": 622,
+      "sha256": "fafc2cac8aa9a047221b20176c23251b9f57e5e9f2608ce1349ca4f8c0786d6a"
+    },
+    {
+      "file": "reference/index.html",
+      "bytes": 5874,
+      "sha256": "20f69b63b5fddc7980b71f51f90f45b1eea9a7fb500d9251678d66627ddc819d"
+    },
+    {
+      "file": "reference/shop-ui.js",
+      "bytes": 15648,
+      "sha256": "bdae7c2c7af80eda09a110cc3f04045039c7d585e5650d611e758b8e91b60904"
+    },
+    {
+      "file": "reference/shop.css",
+      "bytes": 11316,
+      "sha256": "ad211e7a6bceba55d1f93db7820a4cc9774b77c3752197778d884f4e98b9dae7"
+    },
+    {
+      "file": "reference/store.js",
+      "bytes": 4960,
+      "sha256": "3faf9665fa9b27f5546107ce1327465b108887dd5740ad2e7eb80605fa6e726b"
+    },
+    {
+      "file": "rubric/checklist.md",
+      "bytes": 5768,
+      "sha256": "6c75f0893ef8c6074e307a55d5c64ad8a5a815b429ceb8dda77be3e019c7961d"
+    },
+    {
+      "file": "test.cjs",
+      "bytes": 5782,
+      "sha256": "f8e845fa9656119887c0a5e0ae74c9230ca770465384698ed422f40f42179e40"
+    },
+    {
+      "file": "ui-test.cjs",
+      "bytes": 10787,
+      "sha256": "e7a9b107d25ee14151488fc577d9521c73a08682aee933967b9119ac33d9f39d"
+    },
+    {
+      "file": "verify.cjs",
+      "bytes": 1424,
+      "sha256": "fdd764d446910508b34d8361d24ba46e7c9159ec65a0b99bcb4ec90538c4e7aa"
+    }
+  ]
+}
