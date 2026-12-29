@@ -1,0 +1,9 @@
+R3.1 vacuum {"total":80,"down":45,"missing":35,"maxErrors":{"peak_m":4.085620730620576e-14,"time_s":7.549516567451064e-15,"range_m":7.460698725481052e-14,"descendingX_m":4.263256414560601e-14}}
+R3.2 drag {"hz":[120,240,480],"crossingX_m":[4.936319407798945,4.936319407852646,4.936319407855937],"delta_m":5.6991744656897936e-11}
+R3.3 boundary {"offsetCm":[[-10.6,false],[-10.5,true],[0,true],[10.5,true],[10.6,false]],"lowArc":"no crossing"}
+R3.4 speed=7.5 x=4.245534145 offsetCm=-35.4466 clear=false
+R3.4 speed=7.8 x=4.657758381 offsetCm=5.7758 clear=true
+R3.4 speed=8 x=4.936319408 offsetCm=33.6319 clear=false
+R3.5 wind {"winds":[-4,0,4],"range_m":[5.833558193524203,6.799554209363343,7.313349616574589]}
+R3.6 bounded grid 81 runs with 101 samples each
+PASS
