@@ -1,0 +1,6 @@
+Node 24.24.0 | Playwright 1.62.1 | Chrome 159.0.8154.113 | win32 x64
+1440x900 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+375x812 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+320x740 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+960x760 PASS | shop, filters, orientation, validation, rooms, lots, shortage, freight, conflict, double-click, reload, history | 0 HTTP requests, 0 page errors
+PASS | local storage disabled: warning, in-memory order, no persistence

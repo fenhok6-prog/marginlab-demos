@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="240" height="240">
+<path fill="#fff3d6" d="M0 0h120v120H0z"/>
+<g transform="rotate(0 60 60)"><path fill="#bb5525" d="M0 0h22Q22 22 0 22"/><circle r="10" fill="#6d3830"/></g>
+<g transform="rotate(90 60 60)"><path fill="#bb5525" d="M0 0h22Q22 22 0 22"/><circle r="10" fill="#6d3830"/></g>
+<g transform="rotate(180 60 60)"><path fill="#bb5525" d="M0 0h22Q22 22 0 22"/><circle r="10" fill="#6d3830"/></g>
+<g transform="rotate(270 60 60)"><path fill="#bb5525" d="M0 0h22Q22 22 0 22"/><circle r="10" fill="#6d3830"/></g>
+<g transform="rotate(0 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(22.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(45 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(67.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(90 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(112.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(135 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(157.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(180 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(202.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(225 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(247.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(270 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(292.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<g transform="rotate(315 60 60)"><path d="M61 60Q42 21 60 0Q78 21 61 60Z" fill="#f9b72e"/></g>
+<g transform="rotate(337.5 60 60)"><path d="M61 60Q42 21 60 11Q78 21 61 60Z" fill="#de7425"/></g>
+<circle cx="60" cy="60" r="20" fill="#943325"/><g transform="rotate(0 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(40 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(80 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(120 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(160 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(200 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(240 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(280 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g>
+<g transform="rotate(320 60 60)"><circle cx="60" cy="46" r="2.9" fill="#ffdd77"/></g><circle cx="60" cy="60" r="7" fill="#632931"/><path fill="#ab5a2d" d="M5 56h12l-6 8Z"/>
+</svg>
