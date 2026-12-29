@@ -1,0 +1,6 @@
+Chrome 159.0.8154.113 Playwright 1.62.1 Node 24.24.0
+PASS 375 touch + keyboard swipe via pointer L1=10 L2=20 L3=22 fork=5 blocked=0 net=0 faults=0
+PASS 1120 mouse + keyboard swipe via pointer L1=10 L2=20 L3=22 fork=5 blocked=0 net=0 faults=0
+PASS 320 touch + keyboard swipe via pointer L1=10 L2=20 L3=22 fork=5 blocked=0 net=0 faults=0
+PASS 820 mouse + keyboard swipe via pointer L1=10 L2=20 L3=22 fork=5 blocked=0 net=0 faults=0
+PASS 1440 mouse + keyboard swipe via pointer L1=10 L2=20 L3=22 fork=5 blocked=0 net=0 faults=0

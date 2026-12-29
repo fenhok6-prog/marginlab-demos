@@ -1,0 +1,145 @@
+{
+  "id": "B1-01256",
+  "version": "1.0.0",
+  "category": "Visual Coding 网页游戏 / 迷宫寻路 / 中等",
+  "maps": [
+    [
+      "S..9..G",
+      ".###D#.",
+      "..K...#"
+    ],
+    [
+      "S..D.9..G",
+      "##.#.###.",
+      "K..#..D..",
+      "##.#.###.",
+      "...#...9."
+    ],
+    [
+      "S..9....D.G",
+      ".#.#..#.#.#",
+      ".#..9.#.#..",
+      ".####.#.##.",
+      "...D..#..9.",
+      ".#.####.##.",
+      "K#.....9..."
+    ]
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2213,
+      "sha256": "993cd44a6327bba945df28c888886c9c42a50576ad3a8c4bc5242a4317747b33"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2556,
+      "sha256": "7629a799b8189c2de1e555e3957ad5babc70f03ec305b4a07f17e4eafb45a0d8"
+    },
+    {
+      "path": "brief/commission.md",
+      "bytes": 3361,
+      "sha256": "ea747b058e4392558494ef9ea2c9aa48c38f87758ba76d29e66511d7315e4651"
+    },
+    {
+      "path": "evidence/README.md",
+      "bytes": 2015,
+      "sha256": "6b9688851377a9bd5a995d56f56b65506499cf2bd7c3e145fe7415cf0fa1df98"
+    },
+    {
+      "path": "evidence/compare-1120.png",
+      "bytes": 124748,
+      "sha256": "444ca59abf0f45aadb2be503928e7c03dad16105217240733b9b2474124f74bf"
+    },
+    {
+      "path": "evidence/compare-375.png",
+      "bytes": 91306,
+      "sha256": "3b5a6ae81ebec1cb2cdca090639912a95debfe7ea98df3c18d0da82b68b53bdf"
+    },
+    {
+      "path": "evidence/depot-1120.png",
+      "bytes": 278186,
+      "sha256": "0182c5dfb38d17ceeccd9bbf88fca78d6f42ae0b377b7721c7b4f9a8382c04e7"
+    },
+    {
+      "path": "evidence/depot-375.png",
+      "bytes": 117537,
+      "sha256": "b247abbd4838a1522c62e9a8b5bc8e63a5f7f54ebaed048ca752626dd2a2ce95"
+    },
+    {
+      "path": "evidence/logic.txt",
+      "bytes": 383,
+      "sha256": "a764c0d2589198f4ab4b5a7024e193546b14150625f4c1131a08ed91189ccc7d"
+    },
+    {
+      "path": "evidence/start-1120.png",
+      "bytes": 277493,
+      "sha256": "f5dd7dbcc87127b84dff31f78d62c48e3d03a229ba66966465c06a3a9f50ee8f"
+    },
+    {
+      "path": "evidence/start-375.png",
+      "bytes": 119037,
+      "sha256": "5203b7cbe545af34bc6909375486e12f116151893aec432b626ac8f7ba018d1a"
+    },
+    {
+      "path": "evidence/ui.txt",
+      "bytes": 531,
+      "sha256": "72cdbd99f1cd97b01ab0630900d84fe2a13e1b23848a972bd652b505e212a467"
+    },
+    {
+      "path": "inputs/README.md",
+      "bytes": 2450,
+      "sha256": "b792a49c6c65d2d72c7ccd9ebd18619cab837f4ecd677a3158dae66997b70fc3"
+    },
+    {
+      "path": "inputs/levels.js",
+      "bytes": 1198,
+      "sha256": "4923e4c940374ee800ee2f0225fff2b6aafbac3aa43bb58d26ca5532fa34d25c"
+    },
+    {
+      "path": "reference/desk.js",
+      "bytes": 6840,
+      "sha256": "acf3da41507aeb66278b4f245876042887df9b406ff4fa813bbec684046f5d17"
+    },
+    {
+      "path": "reference/engine.js",
+      "bytes": 2707,
+      "sha256": "d60421f55fd4104c8bdf1e23a83739e5e887c07530b77bf418f9e0de357de79a"
+    },
+    {
+      "path": "reference/index.html",
+      "bytes": 5617,
+      "sha256": "4f312c25c1eba708f2ad1d0fb94a199ebc58bf33de8217f9a17289236e891344"
+    },
+    {
+      "path": "reference/station.css",
+      "bytes": 10928,
+      "sha256": "d2c914ed215b39541e6a4fef5d519465d12fe937b353b3a14b43ba2cfd139312"
+    },
+    {
+      "path": "reference/tiles.js",
+      "bytes": 7393,
+      "sha256": "2dc9c97271d09698f3bd20f93f25ff558f2b4057342c0d5abb769c327d30ceb2"
+    },
+    {
+      "path": "rubric/checklist.md",
+      "bytes": 4157,
+      "sha256": "e50a1176e325c1fa42589c6220c91af4ee9ddb082dc7e4fded4e20b7b89db044"
+    },
+    {
+      "path": "test.cjs",
+      "bytes": 3727,
+      "sha256": "23449d491a3b3d84f7a6349531b2741645aff6bf5cf5a3593e83132c7771043f"
+    },
+    {
+      "path": "ui-test.cjs",
+      "bytes": 5350,
+      "sha256": "eb9c86a548a935c06dc1bbe37d29a76533a075a01f7311dbf2bffeaa6ddeda0f"
+    },
+    {
+      "path": "verify.cjs",
+      "bytes": 908,
+      "sha256": "30170127510225238e0304ba566b59e47bd08dc1c88446c6ba1e70ce5eca9f47"
+    }
+  ]
+}
